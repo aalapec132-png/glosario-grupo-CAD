@@ -11,7 +11,8 @@
 *(Esta seccion sera completada por el Estudiante 2)*
 ---
 ## Terminos de Software
-*(Esta seccion sera completada por el Estudiante 3)*
+El software es el conjunto de programas, instrucciones y reglas informáticas que permiten
+ a un equipo físico (hardware) realizar tareas específicas.
 ---
 ## Terminos Generales de Programacion
 La programación utiliza un conjunto de términos fundamentales para crear software, incluyendo algoritmos 
